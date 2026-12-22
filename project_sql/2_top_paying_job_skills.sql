@@ -27,7 +27,7 @@ WITH top_paying_jobs AS (
         salary_year_avg IS NOT NULL 
     ORDER BY 
         salary_year_avg DESC
-    LIMIT 10
+    LIMIT 25
 ) 
 SELECT 
     top_paying_jobs.*,
@@ -41,16 +41,11 @@ ORDER BY
     salary_year_avg DESC;
 
 /*Headline insights
-Python is the most common skill. It appears in 7 of the 10 roles (70%), and it's the only skill that shows up in both UK and Norway postings.
-SQL and Excel tie for second. Each appears in 4 of 10 roles (40%).
-Excel is linked to the highest pay. The roles that list Excel 
-average about 133,650, mainly because of the top two postings 
-(Deutsche Bank at 180,000 and Shell at 156,500). 
-The more technical roles that list Python average about 95,300.
-Tableau is the main visualisation tool. It appears in 3 roles (30%). 
-Looker, Power BI and Matplotlib each appear in 1 or 2.
-Cloud and platform skills are spread thinly. BigQuery, GCP, Azure, 
-Databricks and SAP each appear only once, so no single cloud platform stands out.
+The same three skills lead: Excel, Python and SQL. 
+Tableau and Power BI follow.
+Python is linked to better-paid roles. 
+SQL alone doesn't raise pay much.
+Office-only roles pay least.  
 
 [
   {
