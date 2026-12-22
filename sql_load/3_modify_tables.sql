@@ -49,3 +49,23 @@ SELECT COUNT(*) FROM company_dim;
 SELECT COUNT(*) FROM job_postings_fact;
 SELECT COUNT(*) FROM skills_dim;
 SELECT COUNT(*) FROM skills_job_dim;
+
+SELECT *
+FROM job_postings_fact
+LIMIT 100;
+
+SELECT job_posted_date 
+FROM job_postings_fact
+LIMIT 10;
+
+SELECT 
+    COUNT(job_id),
+    EXTRACT(MONTH FROM job_posted_date) AS month
+FROM
+    job_postings_fact
+WHERE
+    job_title_short = 'Data Analyst'
+GROUP BY
+    month
+ORDER BY 
+    COUNT(job_id) DESC;
