@@ -15,10 +15,9 @@ INNER JOIN
 INNER JOIN 
     skills_dim ON skills_job_dim.skill_id = skills_dim.skill_id
 WHERE
-    job_title_short = 'Data Analyst' AND
-    (job_location ILIKE '%United Kingdom%' OR job_location ILIKE '%Norway%')
+    job_title_short = 'Data Analyst'
 GROUP BY
     skills
 ORDER BY
     demand_count DESC
-LIMIT 25
+LIMIT 25;

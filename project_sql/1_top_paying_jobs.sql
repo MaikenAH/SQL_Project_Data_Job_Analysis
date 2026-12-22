@@ -1,10 +1,10 @@
 /***Question: What are the top-paying data analyst jobs?**
-- Identify the top 10 highest-paying Data Analyst roles that are available remotely.
+- Identify the top 10 highest-paying Data Analyst roles that are available in UK and Norway.
 - Focuses on job postings with specified salaries.
 - Why? Aims to highlight the top-paying opportunities for Data Analysts, offering insights 
-into employment options and location flexibility.*/ 
+into employment options and location.*/ 
 
---Top 10 highest paying data analyst roles that are either remote or local
+
 SELECT
 	job_id,
 	job_title,

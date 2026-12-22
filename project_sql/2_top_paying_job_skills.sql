@@ -4,7 +4,7 @@ and what skills are required?**
 - Identify the top 10 highest-paying Data Analyst 
 jobs and the specific skills required for these roles.
 - Filters for roles with specified salaries that 
-are remote
+are in the UK or Norway
 - Why? It provides a detailed look at which 
 high-paying jobs demand certain skills, 
 helping job seekers understand which skills
